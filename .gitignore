@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+exacto/salida/
+exacto/datos/cubic_graph*.g6
+reconocimiento/datos/

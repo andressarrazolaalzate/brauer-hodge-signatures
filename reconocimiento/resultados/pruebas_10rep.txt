@@ -1,0 +1,5 @@
+B-mu  0.7255 ± 0.0024  (10 repeticiones)
+  vs B-1         0.7117 ± 0.0028  dif +0.0138  p=0.0020  Holm=0.0078  (signos +10/-0)
+  vs B-mu-perm   0.6978 ± 0.0023  dif +0.0277  p=0.0020  Holm=0.0078  (signos +10/-0)
+  vs B-mu-diag   0.7308 ± 0.0026  dif -0.0053  p=0.0020  Holm=0.0078  (signos +0/-10)
+  vs Lw          0.7330 ± 0.0025  dif -0.0075  p=0.0020  Holm=0.0078  (signos +0/-10)

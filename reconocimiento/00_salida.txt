@@ -1,0 +1,4 @@
+casos 193 fallos 0
+mu=1 da 2I+A: True
+con A_mu en lugar de A coincide: False
+Hadamard con A sin pesos: 137 de 137

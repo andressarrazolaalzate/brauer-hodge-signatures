@@ -1,0 +1,8 @@
+IMDB-BINARY B-1 limpio 0.7143 ± 0.0065 rasgos 1.9s cv 47s
+IMDB-BINARY B-1-diag limpio 0.7126 ± 0.0063 rasgos 18.6s cv 75s
+IMDB-BINARY B-1+Stokes-1 limpio 0.7215 ± 0.0054 rasgos 2212.5s cv 133s
+IMDB-BINARY B-1-diag+Stokes-1-diag limpio 0.7194 ± 0.0050 rasgos 2361.9s cv 143s
+IMDB-BINARY Stokes-1 limpio 0.7182 ± 0.0031 rasgos 1969.1s cv 36s
+IMDB-BINARY Adj limpio 0.7133 ± 0.0046 rasgos 1.3s cv 36s
+IMDB-BINARY NetLSD limpio 0.7220 ± 0.0059 rasgos 1.6s cv 39s
+IMDB-BINARY WL-sin limpio 0.7205 ± 0.0095 rasgos 5.9s cv 707s

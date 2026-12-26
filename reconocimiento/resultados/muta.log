@@ -1,0 +1,21 @@
+Mutagenicity B-mu limpio 0.7279 ± 0.0013 rasgos 89.9s cv 307s
+Mutagenicity B-1 limpio 0.7146 ± 0.0018 rasgos 131.9s cv 325s
+Mutagenicity B-mu-diag limpio 0.7330 ± 0.0017 rasgos 123.5s cv 295s
+Mutagenicity B-1-diag limpio 0.7139 ± 0.0026 rasgos 133.9s cv 248s
+Mutagenicity B-mu-perm limpio 0.6986 ± 0.0008 rasgos 140.0s cv 287s
+Mutagenicity B-mu-s1 limpio 0.7281 ± 0.0022 rasgos 132.2s cv 354s
+Mutagenicity B-mu-s2 limpio 0.7298 ± 0.0022 rasgos 139.8s cv 341s
+Mutagenicity B-mu-s3 limpio 0.7295 ± 0.0009 rasgos 141.2s cv 305s
+Mutagenicity B-mu-s5 limpio 0.7262 ± 0.0009 rasgos 145.5s cv 344s
+Mutagenicity B-mu-s8 limpio 0.7258 ± 0.0009 rasgos 137.8s cv 286s
+Mutagenicity B-mu-s16 limpio 0.7214 ± 0.0006 rasgos 141.8s cv 348s
+Mutagenicity Lw limpio 0.7331 ± 0.0026 rasgos 17.0s cv 361s
+Mutagenicity Adj limpio 0.6908 ± 0.0021 rasgos 30.6s cv 352s
+Mutagenicity NetLSD limpio 0.7074 ± 0.0012 rasgos 31.5s cv 372s
+Mutagenicity B-mu+Stokes-mu limpio 0.7238 ± 0.0022 rasgos 145.3s cv 584s
+Traceback (most recent call last):
+  File "/mnt/project-files/experimento/01_clasificar.py", line 34, in <module>
+    Xall = wl_vectores(todos, etiquetas=(m == 'WL-et'))
+  File "/mnt/project-files/experimento/firmas.py", line 126, in wl_vectores
+    X = np.zeros((len(gs), len(dic)))
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 159. GiB for an array with shape (21685, 984499) and data type float64

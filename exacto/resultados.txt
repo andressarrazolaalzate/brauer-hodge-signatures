@@ -1,0 +1,62 @@
+clique 95 graphlet 95 2fwl 0 (1, ((14630783999390210745, 25), (15760092033339731299, 300), (18309426434816817202, 300)))
+140790 ((1, 25), (2, 150), (3, 250), (4, 83), (5, 3)) 461602 ((1, 25), (2, 150), (3, 250), (4, 83), (5, 3))
+S formula True rank {(np.int64(126), (250, 150))} L1up 105
+real traces [14378.5358 14378.5487 14403.5413 14450.3707 14451.2764 14498.4432
+ 14498.4588 14546.4507 14546.4631 14570.4139 14570.4707 14570.5055
+ 14570.5496 14582.4208 14582.5297] min gap 0.012343090700596804
+graph6 lookup
+shift 1 stokes trace separates 105 singular 0
+shift 2 stokes trace separates 105 singular 0
+shift 3 stokes trace separates 105 singular 0
+shift 4 stokes trace separates 105 singular 0
+shift 5 stokes trace separates 105 singular 0
+shift 8 stokes trace separates 105 singular 0
+shift 16 stokes trace separates 105 singular 0
+pair: 2fwl differs True charpoly equal True clq True graphlet True L1up [(240667, 202886, 364180, 560764, 76532, 113763), (240667, 202886, 364180, 560764, 76532, 113763)]
+1 [((160931, 834093, 306029), 457605), ((453206, 88455, 845374), 746467)]
+2 [((838539, 893625, 84218), 615481), ((264027, 257111, 401609), 905093)]
+3 [((998626, 111429, 895329), 400272), ((13421, 752270, 687883), 903055)]
+4 [((947381, 968666, 458654), 201028), ((896077, 231410, 253488), 430240)]
+5 [((916594, 61027, 813903), 606451), ((814883, 499008, 391157), 389927)]
+8 [((838222, 919400, 825332), 91808), ((364068, 605652, 284296), 598835)]
+16 [((592958, 822359, 747673), 100898), ((351095, 18215, 457862), 884779)]
+pair spec diff 0.21985149723056274 83.5992582332324
+
+real	0m19.337s
+user	0m18.936s
+sys	0m0.178s
+14 2-FWL distinct 540
+14 shift 1 distinct 540 of 540 singular mod p 0
+14 shift 2 distinct 540 of 540 singular mod p 0
+14 shift 3 distinct 540 of 540 singular mod p 0
+14 shift 4 distinct 540 of 540 singular mod p 0
+14 shift 5 distinct 540 of 540 singular mod p 0
+14 shift 8 distinct 540 of 540 singular mod p 0
+14 shift 16 distinct 540 of 540 singular mod p 0
+14 NN spectra Linf min/median 0.4283746251667182 2.4798775661939523 max eig 66.0
+14 NN heat curve min/median 9.905886680638964e-05 0.0070150271786392215
+14 adj distinct NN<1e-8: 6 adj NN median 0.22499493893726433
+14 swap change median brauer 5.626000946025002 adj 0.4674530857387414
+84 471 L1up equal True 2fwl differ True stokes tr 54 54 graphlet eq True
+208 210 L1up equal True 2fwl differ True stokes tr 27 27 graphlet eq False
+243 248 L1up equal True 2fwl differ True stokes tr 27 27 graphlet eq True
+16 2-FWL distinct 4207
+16 shift 1 distinct 4207 of 4207 singular mod p 0
+16 shift 2 distinct 4207 of 4207 singular mod p 0
+16 shift 3 distinct 4207 of 4207 singular mod p 0
+16 shift 4 distinct 4207 of 4207 singular mod p 0
+16 shift 5 distinct 4207 of 4207 singular mod p 0
+16 shift 8 distinct 4207 of 4207 singular mod p 0
+16 shift 16 distinct 4207 of 4207 singular mod p 0
+16 NN spectra Linf min/median 0.059438434123569195 1.7754629906753863 max eig 65.99999999999994
+16 NN heat curve min/median 3.36094768662587e-05 0.0029020439821072497
+16 adj distinct NN<1e-8: 85 adj NN median 0.16759750079201252
+16 swap change median brauer 4.7046199924929795 adj 0.41791885000361884
+14 adj classes Counter({1: 534, 2: 3}) pairs 3 of 145530
+14 distinct Stokes spectra 68 largest class [((), 112), ((np.float64(27.0),), 81), ((np.float64(27.0), np.float64(27.0)), 52)]
+[((np.float64(27.0), np.float64(27.0)), (np.float64(27.0), np.float64(27.0))), ((np.float64(27.0),), (np.float64(27.0),)), ((np.float64(27.0),), (np.float64(27.0),))]
+16 adj classes Counter({1: 4122, 2: 41, 3: 1}) pairs 44 of 8847321
+16 distinct Stokes spectra 136 largest class [((), 801), ((np.float64(27.0),), 770), ((np.float64(27.0), np.float64(27.0)), 454)]
+[100, 'm', 414, 'S', 0.0021, 'eig', 0.0131, 'adj eig', 0.0073, 'tri', 743, 'stokes solve, masses given', 0.048]
+[300, 'm', 1400, 'S', 0.0028, 'eig', 0.0739, 'adj eig', 0.0052, 'tri', 2693, 'stokes solve, masses given', 0.483]
+[999, 'm', 4664, 'S', 0.0079, 'eig', 0.1857, 'adj eig', 0.0719, 'tri', 8410]
