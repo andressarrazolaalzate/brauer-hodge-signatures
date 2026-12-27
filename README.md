@@ -69,6 +69,8 @@ directory of your choice, keeping one folder per collection.
 | `03_triangulos.py DIR SET ...` | Triangle counts per collection |
 | `04_wl_disperso.py DIR SET REPS` | The Weisfeiler–Lehman descriptors with sparse histograms; the dense form needs 159 GiB on Mutagenicity |
 | `05_clave_10rep.py DIR` | The five decisive descriptors of Mutagenicity with ten repetitions |
+| `06_auditoria_semillas.py` | Reruns the shuffled-multiplicity control with three different seeds |
+| `07_auditoria_operadores.py` | Checks the compound masses, the Hadamard identity and the Stokes operator against their definitions |
 
 For example:
 
@@ -90,4 +92,6 @@ MIT, see `LICENSE`.
 
 ## Citation
 
-To be completed with the ICPRS-27 proceedings reference.
+A. Sarrazola-Alzate and A. Moreno Cañadas, "Brauer-Induced Hodge Signatures for
+Structural Pattern Recognition," in *Proc. 16th Int. Conf. Pattern Recognition
+Systems (ICPRS-27)*, Bordeaux, France, Mar. 2027, to appear.
