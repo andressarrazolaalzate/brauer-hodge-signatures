@@ -84,6 +84,10 @@ decisive ones, which are in `Mutagenicity_10rep.json`.
 
 A full run of both parts takes about four and a half hours on four cores.
 
+## License
+
+MIT, see `LICENSE`.
+
 ## Citation
 
 To be completed with the ICPRS-27 proceedings reference.
