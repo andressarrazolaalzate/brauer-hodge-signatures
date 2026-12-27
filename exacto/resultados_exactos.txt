@@ -1,0 +1,16 @@
+540 espectros no nulos distintos 186 pares 133822 de 145530
+  con dim ker (b0) incluida: 190 pares 134131
+  sin triangulos 112 b0 entre ellos Counter({1: 110, 2: 2})
+  pares coespectrales [(True, True, ['-54', '729']), (True, True, ['-27']), (True, True, ['-27'])]
+14 cliques distintos 14 pares separados 117818 de 145530
+14 graphlets de 5 distintos 341 pares separados 145124 de 145530
+14 L1-up distintos 23 pares separados 123441 de 145530
+4207 espectros no nulos distintos 1242 pares 8074585 de 8847321
+  con dim ker (b0) incluida: 1258 pares 8086722
+  sin triangulos 801 b0 entre ellos Counter({1: 792, 2: 9})
+16 cliques distintos 21 pares separados 7053380 de 8847321
+16 graphlets de 5 distintos 1060 pares separados 8816067 de 8847321
+16 L1-up distintos 33 pares separados 7373961 de 8847321
+100 mediana 0.0007 s [0.00081, 0.00066, 0.00061]
+1000 mediana 0.0018 s [0.0018, 0.0016, 0.00183]
+10000 mediana 0.0139 s [0.01504, 0.01349, 0.01386]
