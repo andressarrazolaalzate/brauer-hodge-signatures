@@ -1,6 +1,6 @@
 # Brauer-Induced Hodge Signatures for Structural Pattern Recognition
 
-Code, catalogs and residues for the paper *Brauer-Induced Hodge Signatures for
+Code and results for the paper *Brauer-Induced Hodge Signatures for
 Structural Pattern Recognition*, by Andrés Sarrazola-Alzate and Agustín Moreno
 Cañadas (ICPRS-27).
 
@@ -27,12 +27,15 @@ prove nothing.
 | Script | Claim in the paper |
 |---|---|
 | `01_hadamard_cubicos_par14.py` | Hadamard identity (Thm. 1) on random graphs, and the residues 73039 / 892227 that separate the 14-vertex pair |
-| `02a_srg_conmutacion.py` | Builds the 15 graphs SRG(25,12,5,6) from two Latin-square seeds by descendants, complement and Godsil–McKay switching, and checks their residues against the paper's list |
+| `02a_srg_conmutacion.py` | Builds the 15 graphs SRG(25,12,5,6) from two Latin-square seeds by descendants, complement and Godsil–McKay switching, and checks their residues against the reference list in the script |
 | `02b_srg_busqueda.py` | Optional: the same 15 graphs found by SAT search instead, as an independent construction |
 | `03_srg_tabla1_desplazamientos.py` | Table I on the strongly regular class: clique vectors, 5-graphlets, 2-FWL, the formula S = 3924I − 252A − 36J, the unit-weight L1-up, and the Stokes traces for every shift |
 | `04_cubicos_2fwl_desplazamientos_perturbacion.py` | Cubic catalogs: 2-FWL, the shifts s in {1,2,3,5,8,16}, and the edge-swap perturbation |
 | `05_stokes_cubicos.py` | Stokes signature on the cubic catalogs, including the triangle-free regime |
-| `06_tiempos.py` | Assembly and eigenvalue times |
+| `06_tiempos.py` | Assembly and eigenvalue times on random geometric graphs |
+| `07_stokes_exacto.py CATALOG.g6` | Stokes signature on the cubic catalogs in exact rational arithmetic, written independently of `nucleo.py`: 186 and 1,242 distinct nonzero spectra |
+| `08_tabla1_cubicos.py 14\|16` | Table I on the cubic catalogs: clique counts, 5-graphlets and unit-weight L1-up |
+| `09_tiempos_cubicos.py` | Sparse assembly times on random cubic graphs |
 
 `03` reads the file that `02a` or `02b` writes to `exacto/salida/srg.pkl`, so run
 one of them first. `02a` alone usually stops short of the full class, five or six
@@ -40,15 +43,18 @@ graphs in our runs; `02b` re-runs the switching of `02a` and completes the set o
 15 with a SAT search, so it is the one to run to reproduce Table I.
 
 `exacto/datos/srg25_12_5_6.g6` holds the 15 strongly regular graphs in the order
-of the residues quoted in the paper. They were generated independently rather
-than downloaded. The cubic catalogs are not redistributed here: download
+of the list `paper` in `02a_srg_conmutacion.py`. They were generated independently
+of McKay's list, which is the same complete class of 15 graphs. The cubic catalogs are not redistributed here: download
 `cubic_graph14.g6` and `cubic_graph16.g6` from
 <https://github.com/wangweiAHPU/cospectral_cubic_graphs> into `exacto/datos/`, or
 point the environment variable `CATALOGOS` at the directory that holds them.
 Scripts `04` and `05` take the catalog order as their argument, for instance
 `python3 05_stokes_cubicos.py 14`.
 
-`exacto/resultados.txt` is the output of a full run.
+`exacto/resultados.txt` is the output of a full run of scripts `01` to `06`. Its
+68 and 136 Stokes spectra come from `05`, which rounds eigenvalues to five
+decimals and merges some of them; the exact counts are those of `07`, in
+`exacto/resultados_exactos.txt`.
 
 ## Recognition experiment (`reconocimiento/`)
 
@@ -70,6 +76,7 @@ directory of your choice, keeping one folder per collection.
 | `04_wl_disperso.py DIR SET REPS` | The Weisfeiler–Lehman descriptors with sparse histograms; the dense form needs 159 GiB on Mutagenicity |
 | `05_clave_10rep.py DIR` | The five decisive descriptors of Mutagenicity with ten repetitions |
 | `06_auditoria_semillas.py` | Reruns the shuffled-multiplicity control with three different seeds |
+| `08_lineas_base.py DIR SET REPS PROCS` | Baselines added after the protocol was fixed: only n, m and the triangle count (Table II), and the unit-weight L1-up on IMDB-BINARY |
 | `07_auditoria_operadores.py` | Checks the compound masses, the Hadamard identity and the Stokes operator against their definitions |
 
 For example:
@@ -84,7 +91,7 @@ the run logs, and `tablas.md` with the tables and tests. Mutagenicity was run
 with three repetitions for the seventeen descriptors and ten for the five
 decisive ones, which are in `Mutagenicity_10rep.json`.
 
-A full run of both parts takes about four and a half hours on four cores.
+The logged classification runs add up to 5.1 hours on four cores.
 
 ## License
 
